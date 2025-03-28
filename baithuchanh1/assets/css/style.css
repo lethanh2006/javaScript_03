@@ -109,7 +109,7 @@
 
 @media (max-width: 768px){
     .section-three .inner-box1 {
-        width: 40%;
+        width: 30%;
     }
     .section-three .inner-box2 .content .inner-boxx {
         display: flex;
