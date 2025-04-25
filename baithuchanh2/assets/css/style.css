@@ -1,0 +1,46 @@
+body {
+    background-color: #FEFAE0;
+}
+.title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.inner-box ul {
+    list-style: none;
+    padding: 20px;
+
+}
+.inner-box {
+    margin: 0 auto;
+    width: 700px;
+    border: 2px dashed #DDA15E;
+    background-color: white;
+}
+.inner-box ul li {
+    padding: 10px;
+    border-radius: 5px; 
+    margin: 3px;
+}
+li:nth-child(odd){
+    background-color: #FDEFCD !important;
+}
+.inner-box .morning {
+    background-color: #F4A261;
+}
+.inner-box .afternoon {
+    background-color: white;
+}
+.inner-box .evening {
+    background-color: #D9F7F6;
+}
+.important {
+    font-weight: bold;
+}
+input[type="checkbox"] {
+    accent-color: green;
+}
+li:hover::after {
+    content: '✅';
+}
+
