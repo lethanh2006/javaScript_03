@@ -2,7 +2,9 @@
 .section-one img {
     width: 100%;
     height: 200px;
+    object-fit: cover;
 }
+
 .section-two .ul {
     display: flex;
     align-items: center;
@@ -124,7 +126,6 @@
 
 .footer .inner-wrap {
     display: flex; 
-    justify-content: space-between; 
     align-items: center; 
     background-color: #BEBEBE;
 }
@@ -136,7 +137,6 @@
 .footer .inner-box2 {
     flex: 2; 
     display: flex; 
-    flex-direction: row; 
     align-items: center; 
     justify-content: flex-end;
 }
