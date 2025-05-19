@@ -165,6 +165,7 @@ button{
 .img:before{
   content: '';
   position: absolute;
+  background-image: url(../images/bg.jpg);
   right: 0;
   top: 0;
   width: 900px;
