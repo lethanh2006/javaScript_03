@@ -1,0 +1,139 @@
+.calc {
+    width: 600px;
+    height: 800px;
+    border: 10px solid #CBCCCB;
+    margin: auto;
+    padding: 0;
+}
+.box1 {
+    width: 581px;
+    height: 200px;
+    border: 10px solid #CBCCCB;
+    margin: 0;
+    padding: 0;
+}
+.box2 {
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+.box2 .so1 {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+    
+}
+.box2 .so2 {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+}
+.box2 .so3 {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+}
+.box2 .cong {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+    background: orange;
+}
+.box2 .so4 {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+}
+.box2 .so5 {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+}
+.box2 .so6 {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+}
+.box2 .tru {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+    background: orange;
+}
+.box2 .so7 {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+}
+.box2 .so8 {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+}
+.box2 .so9 {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+}
+.box2 .nhan{
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+    background: orange;
+}
+.box2 .soc {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+    background: orange;
+}
+.box2 .so0 {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+    background: orange;
+}
+.box2 .bang {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+    background: orange;
+}
+.box2 .chia {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    padding-top : 50px ;
+    padding-left: 50px;
+    background: orange;
+}
