@@ -1,0 +1,80 @@
+.header .inner-wrap {
+    display: flex;
+    justify-content: space-between;
+    background: red;
+}
+.header .inner-wrap .box1 ul{
+    display: flex;
+}
+.header .inner-wrap .box1 ul li {
+    list-style: none;
+    padding: 20px;
+    color: white;
+}
+.header .inner-wrap .box2 ul{
+    display: flex;
+}
+.header .inner-wrap .box2 ul li {
+    list-style: none;
+    padding: 20px;
+    color: white;
+}
+
+.section-one .inner-wrap{
+    display: flex;
+    width: 600px;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+}
+.section-one .inner-wrap .logo{
+    font-size: 50px;
+    margin-right: 40px;
+}
+.section-one .inner-wrap .inner-box {
+    background: gray;
+    display: flex;
+    width: 600px;
+    height: 50px;
+    margin: 20px;
+}
+.section-one .inner-wrap .inner-box .title {
+    font-size: 30px;
+    padding: 5px;
+}
+.section-one .inner-wrap .inner-box .title span {
+    font-weight: 600;
+    margin-left: 5px;
+    margin-right: 10px;
+}
+.section-one .inner-wrap .inner-box .btn {
+    height: 40px;
+    margin-top: 3px;
+    color: white;
+    background: red;
+    border: none;
+}
+.section-two {
+    border: floralwhite;
+}
+.section-two ul {
+    display: flex;
+    margin-left: 120px;
+}
+.section-two ul li{
+    list-style: none;
+    padding: 20px;
+}
+.section-three {
+    display: flex;
+    width: 100%;
+    height: 300px;
+    gap: 300px;
+}
+.section-three  .inner-box1 .btn{
+    text-align: center;
+    /* background: url(""); */
+}
+.section-three  .inner-box1 .text{
+    text-align: center;
+}
