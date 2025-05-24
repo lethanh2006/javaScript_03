@@ -1,0 +1,21 @@
+.calc {
+    width: 595px;
+    height: 850px;
+    border: 10px solid #CBCCCB;
+    margin: auto;
+    padding: 0;
+}
+.box1 {
+    width: 581px;
+    height: 200px;
+    border: 10px solid #CBCCCB;
+    margin: 0;
+    padding: 0;
+}
+.box2 {
+    display: flex;
+    flex-wrap: wrap;
+}
+.btn {
+    padding: 69px;
+}
