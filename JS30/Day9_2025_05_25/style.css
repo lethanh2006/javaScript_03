@@ -1,0 +1,13 @@
+.container{
+    width: 300px;
+    height: 600px;
+    margin: auto;
+    text-align: center;
+}
+.container .wrap {
+    display: flex;
+    flex-direction: column;
+}
+.container .wrap .bg-select {
+    padding: 60px;
+}
