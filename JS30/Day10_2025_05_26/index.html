@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Trinh chieu anh bang DOM</h1>
+        <img id="container-img" src="./tải xuống (1).jpg">
+        <div>
+            <button onclick="front()">truoc</button>
+            <button onclick="back()">sau</button>
+        </div>
+    </div>
+    <script>
+        const list = ["./tải xuống (1).jpg","./tải xuống (2).jpg","./tải xuống.jpg"];
+        let index = 0 ;
+        const displayImg = () => {
+            curImg = document.getElementById("container-img");
+            curImg.style.opacity = 0;
+            curImg.src = list[index];
+            curImg.style.opacity = 1;
+        }
+        const front = () => {
+            index = (index+1) % list.length;
+            displayImg();
+        }
+        const back = () => {
+            index = (index-1+list.length)%list.length;
+            displayImg();
+        }
+    </script>
+</body>
+</html>
