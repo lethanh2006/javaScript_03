@@ -1,0 +1,15 @@
+{
+  "manifest_version" : 3 ,
+  "name" : "..........",
+  "version" : "1.0",
+  "description":"thay doi tieu de",
+  "permission": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches" : ["*://dantri.com.vn/*"],
+      "js":["content.js"]
+    }
+  ]
+}
