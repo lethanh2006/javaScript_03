@@ -20,6 +20,7 @@ const handlechange = () => {
 
 
 changh1.textContent = "udu top 1";
-// getElementsByClassName : trả ra 1 dạng kiểu danh sách phải chỉ vào phần tử 0 thì mới lấy ra đc value 
-// getElementsById : trả ra 1 dom có thể lấy ra luôn 
-
+// getElementsByClassName : trả ra 1 dạng kiểu mảng  phải chỉ vào phần tử 0 thì mới lấy ra đc value (chứa nhiều phần tử)
+// getElementsById : trả ra 1 dom có thể lấy ra value. và nó theo id
+// querySelector: trả về 1 dom và trả về phần tử đầu tiên khớp (1 dom)
+// querySelectorAll : trả về 1 list tất cả các phần tử 
