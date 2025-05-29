@@ -1,0 +1,8 @@
+table {
+    width: 500px;
+    height: 200px;
+    border: 2px solid black;
+}
+.ttd {
+    padding: 10px;
+}
