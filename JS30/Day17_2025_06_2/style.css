@@ -1,0 +1,20 @@
+table, th,td {
+    border: 1px solid #333;
+    border-collapse: collapse;
+    padding: 6px 10px;
+}
+
+th {
+    background: white;
+}
+button.edit {
+    background-color: orange;
+    border: none;
+    padding: 5px 10px;
+    color: #eeee;
+}
+button.delete{
+    background-color: red;
+    border: none;
+    color: white;
+}
