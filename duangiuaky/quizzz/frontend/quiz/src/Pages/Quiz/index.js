@@ -4,7 +4,8 @@ import { getTopic } from "../../services/topicService";
 import { getListQuestion } from "../../services/questionService";
 import { getCookie } from "../../helpers/cookie";
 import { createAnswer } from "../../services/quizService";
-
+import "./quiz.css";
+import { MdOutlineSearch } from "react-icons/md";
 function Quiz() {
     const params = useParams();
     const [dataTopic, setDataTopic] = useState();
@@ -57,24 +58,39 @@ function Quiz() {
 
     return (
         <>
-            <h2>chu de quiz : {dataTopic && (<>{dataTopic.name}</>)}</h2>
-            <div className = "form-quiz">
-                <form onSubmit={handleSubmit}>
-                    {dataQuestions.map((item,index) => (
-                        <div className="form-quiz__item" key = {item.id}>
-                            <p> cau {index+1} : {item.question}</p>
-                            {item.answers.map((itemAns , indexAns) => (
-                                <div className="form-quiz__answer" key = {indexAns}>
-                                    <input type = "radio" name = {item.id} value = {indexAns} id={`quiz-${item.id}-${indexAns}`}/>
-                                    <label htmlFor={`quiz-${item.id}-${indexAns}`}>{itemAns}</label>
-                                </div>
-                            ))}
-                        </div>
-                    ))}
-                    <button type="submit">
-                        nop bai
-                    </button>
-                </form>
+
+            <div className="quiz__search">
+                <input type="text" placeholder="Search in Quizizz library"/>
+                <MdOutlineSearch className="quiz__search-icon"/>
+            </div>
+            <div className="quiz__box">
+
+
+                <div className="quiz__header">
+                    <div className="quiz__header-wrap">
+                        <div className="quiz__header-head">chu de quiz : {dataTopic && (<>{dataTopic.name}</>)}</div>
+                    </div>
+                </div>
+
+
+                <div className = "form-quiz">
+                    <form onSubmit={handleSubmit}>
+                        {dataQuestions.map((item,index) => (
+                            <div className="form-quiz__item" key = {item.id}>
+                                <p> cau {index+1} : {item.question}</p>
+                                {item.answers.map((itemAns , indexAns) => (
+                                    <div className="form-quiz__answer" key = {indexAns}>
+                                        <input type = "radio" name = {item.id} value = {indexAns} id={`quiz-${item.id}-${indexAns}`}/>
+                                        <label htmlFor={`quiz-${item.id}-${indexAns}`}>{itemAns}</label>
+                                    </div>
+                                ))}
+                            </div>
+                        ))}
+                        <button type="submit">
+                            nop bai
+                        </button>
+                    </form>
+                </div>
             </div>
         </>
     )
