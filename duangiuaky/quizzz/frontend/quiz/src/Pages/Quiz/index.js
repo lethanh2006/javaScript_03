@@ -68,7 +68,21 @@ function Quiz() {
 
                 <div className="quiz__header">
                     <div className="quiz__header-wrap">
-                        <div className="quiz__header-head">chu de quiz : {dataTopic && (<>{dataTopic.name}</>)}</div>
+                        <div className="quiz__header-box1">
+                            <img src="https://quizizz.com/media/resource/gs/quizizz-media/quizzes/fb2ef2bc-0018-4205-aa58-9847b602d80d?w=200&h=200"/>
+                            <div className="quiz__header-title">
+                                <div className="quiz__header-head">{dataTopic && (<>{dataTopic.name}</>)}</div>
+                                <div className="quiz__header-desc">
+                                    <ul>
+                                        <li>Quiz</li>
+                                        <li>thanhle</li>
+                                        <li>Computers</li>
+                                        <li>85 plays</li>
+                                        <li>hard</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -97,3 +111,4 @@ function Quiz() {
 }
 
 export default Quiz;
+

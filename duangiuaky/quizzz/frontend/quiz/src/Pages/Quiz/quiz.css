@@ -44,4 +44,26 @@
     border: 1px solid #CECECE;
     border-radius: 10px;
 }
-
+.quiz__header-box1 {
+    display: flex;
+  
+}
+.quiz__header-box1 img {
+    width: 80px;
+    height: 80px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.quiz__header-box1 .quiz__header-title .quiz__header-desc ul{
+    display: flex;
+}
+.quiz__header-box1 .quiz__header-title .quiz__header-desc li {
+    padding-right: 20px;
+    list-style: none;
+}
+.quiz__header-box1 .quiz__header-title .quiz__header-head {
+    margin-left: 50px;
+    font-size: 20px;
+    margin-top: 20px;
+    font-weight: 600;
+}

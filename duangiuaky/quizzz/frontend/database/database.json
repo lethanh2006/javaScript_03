@@ -166,117 +166,13 @@
       ]
     },
     {
-      "id": "3467",
-      "userId": 1,
-      "topicId": 2,
-      "answers": [
-        {
-          "questionId": 2,
-          "answers": 1
-        },
-        {
-          "questionId": 3,
-          "answers": 1
-        },
-        {
-          "questionId": 4,
-          "answers": 1
-        },
-        {
-          "questionId": 5,
-          "answers": 1
-        }
-      ]
-    },
-    {
-      "id": "4234",
-      "userId": 1,
-      "topicId": 2,
-      "answers": [
-        {
-          "questionId": 2,
-          "answers": 1
-        },
-        {
-          "questionId": 3,
-          "answers": 1
-        },
-        {
-          "questionId": 4,
-          "answers": 1
-        },
-        {
-          "questionId": 5,
-          "answers": 1
-        }
-      ]
-    },
-    {
-      "id": "1864",
+      "id": "e8d1",
       "userId": 1,
       "topicId": 1,
       "answers": [
         {
           "questionId": 1,
           "answers": 1
-        }
-      ]
-    },
-    {
-      "id": "7e86",
-      "userId": 1,
-      "topicId": 2,
-      "answers": [
-        {
-          "questionId": 2,
-          "answers": 1
-        },
-        {
-          "questionId": 3,
-          "answers": 2
-        },
-        {
-          "questionId": 4,
-          "answers": 1
-        },
-        {
-          "questionId": 5,
-          "answers": 0
-        }
-      ]
-    },
-    {
-      "id": "0a3a",
-      "userId": 1,
-      "topicId": 1,
-      "answers": []
-    },
-    {
-      "id": "8d93",
-      "userId": 1,
-      "topicId": 3,
-      "answers": []
-    },
-    {
-      "id": "e1b8",
-      "userId": 1,
-      "topicId": 2,
-      "answers": [
-        {
-          "questionId": 2,
-          "answers": 0
-        },
-        {
-          "questionId": 3,
-          "answers": 2
-        },
-        {
-          "questionId": 4,
-          "answers": 1
-        },
-        {
-          "questionId": 5,
-          "answers": 0
         }
       ]
     }
