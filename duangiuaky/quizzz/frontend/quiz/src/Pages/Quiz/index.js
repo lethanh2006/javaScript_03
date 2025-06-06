@@ -86,6 +86,11 @@ function Quiz() {
                     </div>
                 </div>
 
+                <div className="quiz__body">
+                    <div className="quiz__question">20 question</div>
+                    <div className="quiz__show">show all answers</div>
+                </div>
+
 
                 <div className = "form-quiz">
                     <form onSubmit={handleSubmit}>

@@ -40,7 +40,6 @@ function Result() {
 
     return (
         <>
-            <h1>ket qua :</h1>
             <div className="result__list">
                 {dataResult.map((item,index) => (
                     <div className="result__item" key={item.id}>

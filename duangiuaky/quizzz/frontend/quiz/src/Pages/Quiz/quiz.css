@@ -67,3 +67,14 @@
     margin-top: 20px;
     font-weight: 600;
 }
+
+.quiz__body {
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+    margin: 20px auto;
+    border: 1px solid #66667A;
+    padding: 20px;
+    border-radius: 10px;
+    background: #FFFFFF;
+}
