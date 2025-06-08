@@ -83,13 +83,47 @@ function Quiz() {
                                 </div>
                             </div>
                         </div>
+                        <div className="quiz__header-box2">
+                                <ul>
+                                    <li>edit</li>
+                                    <li>worksheet</li>
+                                    <li>share</li>
+                                    <li>save</li>
+                                </ul>
+                                <div className="quiz__header-list2">
+                                    <div className="quiz__header-preview">Preview</div>
+                                    <div className="quiz__header-start">Start for FREE</div>
+                                </div>
+
+                            </div>
                     </div>
                 </div>
 
                 <div className="quiz__body">
-                    <div className="quiz__question">20 question</div>
-                    <div className="quiz__show">show all answers</div>
+                    <div className="quiz__body-box1">
+                        <div className="quiz__question">20 question</div>
+                        <div className="quiz__show">show all answers</div>
+                    </div>
+                    <div className="quiz__body-box2">
+                        <div className="quiz__body-wrap1">
+                            {dataQuestions.map((item,index) => (
+                                <div className="form-quiz__item" key={index.id}>
+                                    <div className="quiz__choice">{index+1}. MULTIPLE CHOICE QUESTION</div>
+                                    <div className="quiz__time">30 sec • 1 pt</div>
+                                    
+                                </div>
+                            ))}
+                        </div>
+                        {/* <div className="quiz__body-wrap2">
+                            {dataQuestions.map((item, index) => (
+                                <div className="form-quiz__item1" key={index.id}>
+                                    <div className="quiz__item1-question">{item.question}</div>
+                                </div>
+                            ))}
+                        </div> */}
+                    </div>
                 </div>
+
 
 
                 <div className = "form-quiz">
