@@ -114,8 +114,8 @@
 .quiz__body {
     width: 1000px;
     background: #FFFFFF;
-    margin: 20px auto;
-    height: 300px;
+    margin: 20px auto 0px auto;
+    height: auto;
     border: 1px solid #CECECE;
     border-radius: 10px;
 }
@@ -154,4 +154,15 @@
     color: #6B7E92;
     margin-top: 20px;
     margin-right: 20px;
+}
+
+.form-quiz__cauhoi {
+    font-size: 20px;
+    margin-top: 20px ;
+    margin-left: 40px;
+}
+.form-quiz__answer {
+    margin-top: 10px ;
+    margin-bottom: 10px;
+    margin-left: 40px;
 }

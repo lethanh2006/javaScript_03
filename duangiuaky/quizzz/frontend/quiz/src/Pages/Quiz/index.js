@@ -6,6 +6,8 @@ import { getCookie } from "../../helpers/cookie";
 import { createAnswer } from "../../services/quizService";
 import "./quiz.css";
 import { MdOutlineSearch } from "react-icons/md";
+import { FaFacebook,FaTwitter,FaInstagram } from "react-icons/fa";
+import "../Home/home.css";
 function Quiz() {
     const params = useParams();
     const [dataTopic, setDataTopic] = useState();
@@ -107,43 +109,75 @@ function Quiz() {
                     <div className="quiz__body-box2">
                         <div className="quiz__body-wrap1">
                             {dataQuestions.map((item,index) => (
-                                <div className="form-quiz__item" key={index.id}>
-                                    <div className="quiz__choice">{index+1}. MULTIPLE CHOICE QUESTION</div>
-                                    <div className="quiz__time">30 sec • 1 pt</div>
-                                    
-                                </div>
-                            ))}
-                        </div>
-                        {/* <div className="quiz__body-wrap2">
-                            {dataQuestions.map((item, index) => (
-                                <div className="form-quiz__item1" key={index.id}>
-                                    <div className="quiz__item1-question">{item.question}</div>
-                                </div>
-                            ))}
-                        </div> */}
-                    </div>
-                </div>
-
-
-
-                <div className = "form-quiz">
-                    <form onSubmit={handleSubmit}>
-                        {dataQuestions.map((item,index) => (
-                            <div className="form-quiz__item" key = {item.id}>
-                                <p> cau {index+1} : {item.question}</p>
-                                {item.answers.map((itemAns , indexAns) => (
+                                <div className="form-quiz-question" key={index.id}>
+                                    <div className="form-quiz__item" >
+                                        <div className="quiz__choice">{index+1}. MULTIPLE CHOICE QUESTION</div>
+                                        <div className="quiz__time">30 sec • 1 pt</div>
+                                    </div>
+                                    <div className="form-quiz__cauhoi">
+                                        {item.question}
+                                    </div>
+                                    {item.answers.map((itemAns , indexAns) => (
                                     <div className="form-quiz__answer" key = {indexAns}>
                                         <input type = "radio" name = {item.id} value = {indexAns} id={`quiz-${item.id}-${indexAns}`}/>
                                         <label htmlFor={`quiz-${item.id}-${indexAns}`}>{itemAns}</label>
                                     </div>
                                 ))}
-                            </div>
-                        ))}
-                        <button type="submit">
-                            nop bai
-                        </button>
-                    </form>
+                                </div>
+                            ))}
+                        </div>
+                       
+                    </div>
                 </div>
+            </div>
+            <div className = "home__quizz">
+                <div className = "home__quizz-wrap">
+                    <div className = "home__quizz-box1">
+                        <img src = "https://cdn.prod.website-files.com/60aca2b71ab9a5e4ececf1cf/6792157ffa3e2e9204d4a3b6_%5Bcm%5D%20Brand.svg" />
+                        <div className="home__quizz-desc">✔️ Khả năng tiếp cận & Hòa nhập</div>
+                    </div>
+                    <div className = "home__quizz-box2">
+                        <ul>
+                            <li>Blog Quizizz</li>
+                            <li>Tài nguyên dành cho giáo viên</li>
+                            <li>Nhà giáo dục được chứng nhận</li>
+                            <li>Chuẩn bị kiểm tra trạng thái</li>
+                            <li>Quizizz cho công việc</li>
+                            <li>Trung tâm trợ giúp</li>
+                            <li>Bảng giáo viên</li>
+                            <li>IQAPS</li>
+                            <li>AI Toolkit</li>
+                            <li>Khả năng tiếp cận và hòa nhập</li>
+                            <li>Sơ đồ trang web</li>
+                            <li>Điều khoản dịch vụ</li>
+                        </ul>
+                    </div>
+                    <div className = "home__quizz-box3">
+                        <ul>
+                            <li>bảng tính</li>
+                            <li>Chương trình người bán lại</li>
+                            <li>Chính sách bảo mật</li>
+                            <li>Trung tâm bảo mật</li>
+                            <li>Nghề nghiệp</li>
+                            <li>Liên hệ hỗ trợ</li>
+                            <li>Về chúng tôi</li>
+                        </ul>
+                    </div>
+                    <div className = "home__quizz-box4">
+                        <div className="home__quizz-img">
+                            <img src ="https://cdn.prod.website-files.com/60aca2b71ab9a5e4ececf1cf/60aca2b71ab9a563ffecf204_google%20play.webp" />
+                            <img src ="https://cdn.prod.website-files.com/60aca2b71ab9a5e4ececf1cf/60aca2b71ab9a50fe9ecf205_apple%20app%20store.webp" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div className = "home__footer">
+                <div className = "home__footer-quiz">2024 Quizizz Inc.</div>
+                <ul>
+                    <li><FaFacebook /></li>
+                    <li><FaTwitter /></li>
+                    <li><FaInstagram /></li>
+                </ul>
             </div>
         </>
     )
