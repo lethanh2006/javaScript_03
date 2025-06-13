@@ -108,6 +108,7 @@ function Quiz() {
                     </div>
                     <div className="quiz__body-box2">
                         <div className="quiz__body-wrap1">
+                        <form onSubmit={handleSubmit}>
                             {dataQuestions.map((item,index) => (
                                 <div className="form-quiz-question" key={index.id}>
                                     <div className="form-quiz__item" >
@@ -117,15 +118,21 @@ function Quiz() {
                                     <div className="form-quiz__cauhoi">
                                         {item.question}
                                     </div>
-                                    {item.answers.map((itemAns , indexAns) => (
-                                    <div className="form-quiz__answer" key = {indexAns}>
-                                        <input type = "radio" name = {item.id} value = {indexAns} id={`quiz-${item.id}-${indexAns}`}/>
-                                        <label htmlFor={`quiz-${item.id}-${indexAns}`}>{itemAns}</label>
-                                    </div>
-                                ))}
+                                            {item.answers.map((itemAns , indexAns) => (
+                                            <div className="form-quiz__answer" key = {indexAns}>
+                                                <input type = "radio" name = {item.id} value = {indexAns} id={`quiz-${item.id}-${indexAns}`}/>
+                                                <label htmlFor={`quiz-${item.id}-${indexAns}`}>{itemAns}</label>
+                                            </div>
+                                        ))}
                                 </div>
                             ))}
+
+                            <button type="submit" className="btn-submit">
+                                            nop bai
+                                        </button>
+                                    </form>
                         </div>
+                                    
                        
                     </div>
                 </div>
