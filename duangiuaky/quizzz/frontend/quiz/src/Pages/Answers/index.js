@@ -12,6 +12,8 @@ function Answers() {
             const answersByUserId = await getAnswersByUserId();
             const topics = await getListTopic();
 
+            console.log(answersByUserId);
+
             let result = [];
             for (let i = 0; i < answersByUserId.length; i++) {
                 result.push({

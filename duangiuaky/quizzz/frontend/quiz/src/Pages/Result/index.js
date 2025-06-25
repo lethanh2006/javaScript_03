@@ -12,9 +12,12 @@ function Result() {
         const fetchApi = async () => {
             const dataAnswers = await getAnswers(params.id);
             const dataQuestions = await getListQuestion(dataAnswers.topicId);
+
+            console.log(dataQuestions);
     
             let resultFinal = [];
     
+            
             for (let i = 0; i < dataQuestions.length; i++) {
                 const question = dataQuestions[i];
                 const userAnswer = dataAnswers.answers.find(
@@ -31,6 +34,7 @@ function Result() {
             }
             
     
+            console.log(resultFinal);
             setDataResult(resultFinal); 
         };
     
