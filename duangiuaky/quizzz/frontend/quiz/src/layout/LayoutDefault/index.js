@@ -1,7 +1,6 @@
 import { NavLink , Outlet} from "react-router-dom";
 import "./LayoutDefault.css";
 import { getCookie } from "../../helpers/cookie";
-import { useSelector } from "react-redux";
 
 function LayoutDefault() {
     const token = getCookie("token");

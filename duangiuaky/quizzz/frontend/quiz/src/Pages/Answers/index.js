@@ -12,6 +12,7 @@ function Answers() {
             const answersByUserId = await getAnswersByUserId();
             const topics = await getListTopic();
 
+            console.log(topics);
             console.log(answersByUserId);
 
             let result = [];
@@ -21,6 +22,7 @@ function Answers() {
                     ...answersByUserId[i]
                 });
             }
+            console.log(result);
             setDataAnswers(result.reverse());
         };
         fetchApi();

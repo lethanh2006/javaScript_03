@@ -86,57 +86,68 @@
     {
       "id": "1",
       "topicId": 1,
-      "question": "cau hoi 1",
+      "question": "HTML là viết tắt của...",
       "answers": [
-        "lua chon 1",
-        "lua chon 2",
-        "lua chon 3"
+        "Hyperlinks and Text Markup Language",
+        "Home Tool Markup Language",
+        "Hyper Text Markup Language"
       ],
       "correctAnswer": 2
     },
     {
       "id": "2",
       "topicId": 2,
-      "question": "cau hoi 1",
+      "question": "CSS là viết tắt của?",
       "answers": [
-        "lua chon 1",
-        "lua chon 2",
-        "lua chon 3"
+        "Creative Style Sheets",
+        "Computer Style Sheets",
+        "Cascading Style Sheets"
       ],
       "correctAnswer": 2
     },
     {
       "id": "3",
       "topicId": 2,
-      "question": "cau hoi 2",
+      "question": "Muốn liên kết file HTML với file định nghĩa CSS ta dùng dòng nào sau đây?",
       "answers": [
-        "lua chon 1",
-        "lua chon 2",
-        "lua chon 3"
+        "<style src=”mystyle.css”>",
+        "<stylesheet>mystyle.css</stylesheet>",
+        "<link rel=”stylesheet” type=”text/css” href=”mystyle.css”>"
       ],
       "correctAnswer": 2
     },
     {
       "id": "4",
       "topicId": 2,
-      "question": "cau hoi 3",
+      "question": "Thuộc tính nào định nghĩa CSS ngay trong 1 tag?",
       "answers": [
-        "lua chon 1",
-        "lua chon 2",
-        "lua chon 3"
+        "font",
+        "class",
+        "lstyle"
       ],
       "correctAnswer": 2
     },
     {
       "id": "5",
       "topicId": 2,
-      "question": "cau hoi 4",
+      "question": " Đâu là tag tạo ra 1 danh sách đứng đầu bằng số",
       "answers": [
-        "lua chon 1",
-        "lua chon 2",
-        "lua chon 3"
+        "<ul>",
+        "<list>",
+        "<ol>"
       ],
       "correctAnswer": 2
+    },
+    {
+      "id": "6",
+      "topicId": 1,
+      "question": "Ai là người đưa ra các tiêu chuẩn Web?",
+      "answers": [
+        "Tổ chức World Wide Web Consortium (W3C)",
+        "Apple",
+        "Google"
+      ],
+      "correctAnswer": 0
     }
   ],
   "answers": [
@@ -254,188 +265,6 @@
       ]
     },
     {
-      "id": "0ed7",
-      "userId": 1,
-      "topicId": 2,
-      "answers": [
-        {
-          "questionId": 2,
-          "answers": 1
-        },
-        {
-          "questionId": 3,
-          "answers": 2
-        },
-        {
-          "questionId": 4,
-          "answers": 2
-        },
-        {
-          "questionId": 5,
-          "answers": 0
-        }
-      ]
-    },
-    {
-      "id": "f8d5",
-      "userId": 1,
-      "topicId": 1,
-      "answers": [
-        {
-          "questionId": 1,
-          "answers": 1
-        }
-      ]
-    },
-    {
-      "id": "b0de",
-      "userId": 1,
-      "topicId": 2,
-      "answers": [
-        {
-          "questionId": 2,
-          "answers": 1
-        },
-        {
-          "questionId": 3,
-          "answers": 0
-        },
-        {
-          "questionId": 4,
-          "answers": 1
-        },
-        {
-          "questionId": 5,
-          "answers": 2
-        }
-      ]
-    },
-    {
-      "id": "fc1d",
-      "userId": 1,
-      "topicId": 2,
-      "answers": [
-        {
-          "questionId": 2,
-          "answers": 2
-        },
-        {
-          "questionId": 3,
-          "answers": 0
-        },
-        {
-          "questionId": 4,
-          "answers": 1
-        },
-        {
-          "questionId": 5,
-          "answers": 1
-        }
-      ]
-    },
-    {
-      "id": "b8b9",
-      "userId": 1,
-      "topicId": 2,
-      "answers": [
-        {
-          "questionId": 2,
-          "answers": 1
-        },
-        {
-          "questionId": 3,
-          "answers": 2
-        },
-        {
-          "questionId": 4,
-          "answers": 1
-        },
-        {
-          "questionId": 5,
-          "answers": 0
-        }
-      ]
-    },
-    {
-      "id": "ec1b",
-      "userId": 1,
-      "topicId": 1,
-      "answers": [
-        {
-          "questionId": 1,
-          "answers": 0
-        }
-      ]
-    },
-    {
-      "id": "d596",
-      "userId": 1,
-      "topicId": 2,
-      "answers": [
-        {
-          "questionId": 2,
-          "answers": 1
-        },
-        {
-          "questionId": 3,
-          "answers": 0
-        },
-        {
-          "questionId": 4,
-          "answers": 1
-        },
-        {
-          "questionId": 5,
-          "answers": 2
-        }
-      ]
-    },
-    {
-      "id": "cae2",
-      "userId": 1,
-      "topicId": 1,
-      "answers": [
-        {
-          "questionId": 1,
-          "answers": 1
-        }
-      ]
-    },
-    {
-      "id": "6faa",
-      "userId": 1,
-      "topicId": 1,
-      "answers": [
-        {
-          "questionId": 1,
-          "answers": 0
-        }
-      ]
-    },
-    {
-      "id": "5b04",
-      "userId": 1,
-      "topicId": 2,
-      "answers": [
-        {
-          "questionId": 2,
-          "answers": 2
-        },
-        {
-          "questionId": 3,
-          "answers": 0
-        },
-        {
-          "questionId": 4,
-          "answers": 1
-        },
-        {
-          "questionId": 5,
-          "answers": 2
-        }
-      ]
-    },
-    {
       "id": "7ac7",
       "userId": 1,
       "topicId": 2,
@@ -459,92 +288,46 @@
       ]
     },
     {
-      "id": "5369",
+      "id": "b3b6",
       "userId": 1,
       "topicId": 1,
       "answers": [
         {
           "questionId": 1,
-          "answers": 0
-        }
-      ]
-    },
-    {
-      "id": "0302",
-      "userId": 1,
-      "topicId": 2,
-      "answers": [
-        {
-          "questionId": 2,
-          "answers": 0
-        },
-        {
-          "questionId": 3,
-          "answers": 0
-        },
-        {
-          "questionId": 4,
-          "answers": 2
-        },
-        {
-          "questionId": 5,
-          "answers": 2
-        }
-      ]
-    },
-    {
-      "id": "e55c",
-      "userId": 1,
-      "topicId": 2,
-      "answers": [
-        {
-          "questionId": 2,
-          "answers": 2
-        },
-        {
-          "questionId": 3,
-          "answers": 0
-        },
-        {
-          "questionId": 4,
           "answers": 1
         },
         {
-          "questionId": 5,
+          "questionId": 6,
           "answers": 2
         }
       ]
     },
     {
-      "id": "6bc7",
+      "id": "e9a6",
       "userId": 1,
       "topicId": 1,
       "answers": [
         {
           "questionId": 1,
           "answers": 2
+        },
+        {
+          "questionId": 6,
+          "answers": 2
         }
       ]
     },
     {
-      "id": "95dd",
-      "userId": 9,
-      "topicId": 2,
+      "id": "1304",
+      "userId": 1,
+      "topicId": 1,
       "answers": [
         {
-          "questionId": 2,
-          "answers": 1
+          "questionId": 1,
+          "answers": 2
         },
         {
-          "questionId": 3,
-          "answers": 1
-        },
-        {
-          "questionId": 4,
-          "answers": 0
-        },
-        {
-          "questionId": 5,
+          "questionId": 6,
           "answers": 2
         }
       ]

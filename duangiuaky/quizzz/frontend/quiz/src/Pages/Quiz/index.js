@@ -46,6 +46,12 @@ function Quiz() {
 
             }
         }
+        
+        if (selectedAnswers.length !== dataQuestions.length) {
+            alert("Vui lòng trả lời tất cả các câu hỏi trước khi nộp bài!");
+            return;
+        }
+        // k đẩy id nên tự nhảy 
         let options = {
             userId : parseInt(getCookie("id")) ,
             topicId : parseInt(params.id) ,
@@ -130,7 +136,7 @@ function Quiz() {
                             <button type="submit" className="btn-submit">
                                             nop bai
                                         </button>
-                                    </form>
+                        </form>
                         </div>
                                     
                        

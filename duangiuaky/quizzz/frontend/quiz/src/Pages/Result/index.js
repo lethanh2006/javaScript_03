@@ -13,6 +13,8 @@ function Result() {
             const dataAnswers = await getAnswers(params.id);
             const dataQuestions = await getListQuestion(dataAnswers.topicId);
 
+
+            console.log(dataAnswers);
             console.log(dataQuestions);
     
             let resultFinal = [];
