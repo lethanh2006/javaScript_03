@@ -70,7 +70,7 @@ function CreateTopic() {
         <h2>Tạo chủ đề mới</h2>
         <form onSubmit={handleSubmit}>
             <input type="text" placeholder="Nhập tên chủ đề"  required />
-            <button type="submit">Tạo</button>
+            <button type="submit" className="create-topic-btn">Tạo</button>
         </form>
         </div>
 
@@ -113,7 +113,7 @@ function CreateTopic() {
                 </select>
                 </div>
 
-                <button type="submit">Lưu câu hỏi</button>
+                <button type="submit" className="create-topic-btn">Lưu câu hỏi</button>
             </form>
         </div>
     </div>
