@@ -3,6 +3,7 @@ import { createTopic} from "../../services/createTopicService";
 import {createQuestionByTopicId} from "../../services/createTopicService";
 import { useEffect, useState } from "react";
 import {getListAllQuestion} from "../../services/questionService";
+import "./CreateTopic.css";
 
 function CreateTopic() {
     const [dataListTopic, setDataListTopic] = useState();
