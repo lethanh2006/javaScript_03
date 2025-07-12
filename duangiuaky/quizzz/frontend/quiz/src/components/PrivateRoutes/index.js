@@ -1,7 +1,9 @@
 import { Navigate, Outlet } from "react-router-dom";
+import { useSelector } from "react-redux";
 
 function PrivateRoutes() {
-    const isLogin = true;
+    const isLogin = useSelector((state) => state.login);
+    // const isLogin = true;
     return(
         <>
             {isLogin ? (<Outlet />) : (<Navigate to = "/login" />)}

@@ -58,6 +58,7 @@ function Quiz() {
             topicId : parseInt(params.id) ,
             answers : selectedAnswers
         }
+        console.log(getCookie("id"));
 
         const response = await createAnswer(options);
         if (response) {

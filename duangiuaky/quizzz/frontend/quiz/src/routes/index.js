@@ -23,7 +23,6 @@ export const routes = [
     path: "/logout",
     element: <Logout />,
   },
-
   {
     path: "/",
     element: <LayoutDefault />,
@@ -33,7 +32,7 @@ export const routes = [
         element: <Home />,
       },
       {
-        path : "/createTopic",
+        path: "createTopic", 
         element: <CreateTopic />,
       },
       {
